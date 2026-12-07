@@ -1,13 +1,13 @@
 {
   "sourceId": "roblox-group-details",
-  "lastCheckedAt": "2026-12-06T21:19:31.414Z",
+  "lastCheckedAt": "2026-12-07T09:52:53.462Z",
   "consecutiveFailures": 0,
   "lastError": null,
   "health": {
     "zeroPlayingStreak": 0
   },
   "lastSuccess": {
-    "checkedAt": "2026-12-06T21:19:31.414Z",
+    "checkedAt": "2026-12-07T09:52:53.462Z",
     "parserVersion": "1",
     "normalized": {
       "identity": {
@@ -19,7 +19,7 @@
         "shout": null
       },
       "trends": {
-        "memberCount": 2207796
+        "memberCount": 2207992
       }
     }
   }
