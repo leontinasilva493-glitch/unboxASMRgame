@@ -1,13 +1,13 @@
 {
   "sourceId": "roblox-game-details",
-  "lastCheckedAt": "2026-12-25T19:20:28.758Z",
+  "lastCheckedAt": "2026-12-26T07:19:21.142Z",
   "consecutiveFailures": 0,
   "lastError": null,
   "health": {
     "zeroPlayingStreak": 0
   },
   "lastSuccess": {
-    "checkedAt": "2026-12-25T19:20:28.758Z",
+    "checkedAt": "2026-12-26T07:19:21.142Z",
     "parserVersion": "1",
     "normalized": {
       "identity": {
@@ -26,9 +26,9 @@
         "isContentRestricted": false
       },
       "trends": {
-        "playing": 144,
-        "visits": 123137461,
-        "favoritedCount": 2329330
+        "playing": 161,
+        "visits": 123152398,
+        "favoritedCount": 2329616
       }
     }
   }
